@@ -2,7 +2,7 @@
 # Fase 5 - Evaluación Final POA
 # Fundamentos de Programación (213022) - UNAD
 # Problema 3: Control de inventario y reabastecimiento
-# Autor: [Nombre Apellido]
+# Autor: David Fernando Torres Castañeda
 # ============================================================
 
 # Matriz de inventario (lista de listas).
